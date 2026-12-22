@@ -1,0 +1,4 @@
+__pycache__/
+*.zip
+.DS_Store
+.opentopo_key

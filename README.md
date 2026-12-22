@@ -2,7 +2,7 @@
 
 Website: https://mendboxstudio.com · Updates: https://mendboxstudio.com/updates
 
-> **Need export, separate buildings or bigger areas? Get the full GIS Map: [GIS Map](https://mendboxstudio.com/addons/gis-map)**
+> **Need export, separate buildings or bigger areas? Get the full GIS Map: [GIS Map on Gumroad](https://mendbox.gumroad.com/l/gis-map)**
 
 ![GIS Map Lite](docs/img/cover.jpg)
 
@@ -49,9 +49,11 @@ Colour it by slope, aspect or height. Delaunay triangles and Voronoi cells from 
 ### Bring your own data
 GeoJSON and Shapefile onto the terrain, your own orthophoto, and a camera from a GPS photo.
 
+![Import your own data](docs/gif/import.gif)
+
 ## What the full version adds
 
-The picture below shows the paid GIS Map: [GIS Map](https://mendboxstudio.com/addons/gis-map)
+The picture below shows the paid GIS Map: [GIS Map on Gumroad](https://mendbox.gumroad.com/l/gis-map)
 
 - Export buildings or selected objects as Shapefile or GeoJSON.
 - Save a top view as a map with coordinates.
@@ -70,4 +72,4 @@ GPL-3.0-or-later. Disable GIS Map Lite before you enable the full GIS Map.
 ### Manual and support
 Manual: [docs/manual.md](docs/manual.md). Support: support@mendboxstudio.com. Made by Mendbox Studio.
 
-> **Upgrade to the full GIS Map for export and bigger areas: [GIS Map](https://mendboxstudio.com/addons/gis-map)**
+> **Upgrade to the full GIS Map for export and bigger areas: [GIS Map on Gumroad](https://mendbox.gumroad.com/l/gis-map)**

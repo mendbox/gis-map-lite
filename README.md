@@ -6,6 +6,10 @@ Website: https://mendboxstudio.com · Updates: https://mendboxstudio.com/updates
 
 ![GIS Map Lite](docs/img/cover.jpg)
 
+[![Video: how to use GIS Map](docs/img/video.jpg)](https://youtu.be/MtiZ3GU-vzE)
+
+▶ [Watch the tutorial on YouTube](https://youtu.be/MtiZ3GU-vzE)
+
 ![Amsterdam](docs/img/amsterdam_a.jpg)
 
 ![Grand Canyon](docs/img/grandcanyon_c.jpg)

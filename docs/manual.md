@@ -1,5 +1,7 @@
 # GIS Map for Blender - 3D City & Terrain: user manual
 
+**An alternative to BlenderGIS. Works on Blender 4.2 and newer, including the latest Blender 5.x.**
+
 GIS Map turns a real place into a Blender scene: buildings, roads and water from OpenStreetMap, terrain, and a
 satellite or aerial photo on the ground. This manual covers GIS Map and GIS Map Lite, version 0.1.0.
 Parts marked **(full)** are not in Lite.

@@ -1,5 +1,7 @@
 # GIS Map Lite for Blender - 3D City & Terrain
 
+**An alternative to BlenderGIS. Works on Blender 4.2 and newer, including the latest Blender 5.x.**
+
 Website: https://mendboxstudio.com · Updates: https://mendboxstudio.com/updates
 
 > **Need export, separate buildings or bigger areas? Get the full GIS Map: [GIS Map on Gumroad](https://mendbox.gumroad.com/l/gis-map)**

@@ -16,7 +16,7 @@ Website: https://mendboxstudio.com · Updates: https://mendboxstudio.com/updates
 
 ![Grand Canyon](docs/img/grandcanyon_c.jpg)
 
-### A real place in Blender, free
+### A free BlenderGIS alternative
 GIS Map Lite builds buildings, roads, water, parks and terrain for a spot on the map, up to 1 x 1 km, with a
 satellite or aerial photo on the ground.
 

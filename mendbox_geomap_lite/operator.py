@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import os
 import bpy
+from . import upsell
 from bpy.props import FloatProperty, StringProperty, EnumProperty, BoolProperty
 
 from . import importer, files, imagery, tools
@@ -1179,7 +1180,9 @@ class GEOMAPLITE_PT_panel(bpy.types.Panel):
         row3.operator("geomaplite.delaunay", icon="MESH_DATA")
         row3.operator("geomaplite.voronoi", icon="MESH_GRID")
         box3.label(text="Full GIS Map: bigger areas and export")
-        box3.operator("wm.url_open", text="Get full GIS Map", icon="URL").url = "https://mendboxstudio.com/addons/gis-map"
+        upsell.draw_locked(self.layout, "Export", "EXPORT",
+                           ("Shapefile / GeoJSON", "Map with Coordinates", "Buildings as Objects", "Bigger Areas"))
+        upsell.draw_full(self.layout)
         for c in bpy.data.collections:
             if "geomaplite_lat" in c:
                 fr = geo.LocalFrame(float(c["geomaplite_lat"]), float(c["geomaplite_lon"]))
@@ -1213,6 +1216,8 @@ def _topo_key():
 
 
 _classes = (GEOMAPLITE_OT_allow_online, GeoMapLitePrefs, GeoMapLiteProps, GEOMAPLITE_OT_build, GEOMAPLITE_OT_align_view) + mapview._classes + interact._classes + importer._classes + tools._classes + (GEOMAPLITE_PT_panel,)
+_classes = upsell.classes + _classes
+
 
 
 def register():

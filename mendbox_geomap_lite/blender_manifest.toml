@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "mendbox_geomap_lite"
-version = "0.1.0"
+version = "0.1.1"
 name = "GIS Map Lite for Blender - 3D City & Terrain"
 tagline = "Map and satellite to 3D cities and terrain from OpenStreetMap"
 maintainer = "Mendbox Studio <support@mendboxstudio.com>"
